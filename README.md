@@ -4,10 +4,17 @@
 **University of California, San Diego · Prof. Alex Warstadt**
 
 ## Authors
+- Amrutha Potluri
 - Tanya Bhat
 - Anisha Ramesh
 - Samuel Chae
-- Amrutha Potluri
+
+## My role (Amrutha Potluri)
+
+- Built the team's shared 1,500-sentence parallel dataset (native script plus 3 romanizations) from Dakshina.
+- Led RQ3, back-transliteration (romanized to native script). Few-shot Sarvam-105B cut character error rate from 55% (dictionary baseline) to 6% on 300 held-out sentences, and stayed under 7.5% across all 3 romanization styles (95% bootstrap CIs). Code is in `rq3/`.
+
+Copied from the team repo [tbhat-ops/LIGN_167_Project](https://github.com/tbhat-ops/LIGN_167_Project).
 
 ## Overview
 
@@ -68,6 +75,7 @@ All experiments use a parallel sentence set derived from the Dakshina dataset, w
 
 - **H2a ✅** Every model assigns higher per-word surprisal to romanized text (gap: 5–26 bits/word)
 - **H2c ⚠️** Contrary to our hypothesis, deterministic romanization is often *harder* for models than human romanization (4/7 models), possibly because human spellings overlap more with English patterns the models already know
+- **RQ3:** Few-shot Sarvam-105B recovers native script at 6% character error rate, against 55% for a dictionary baseline
 
 ## Setup
 
